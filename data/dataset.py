@@ -47,7 +47,7 @@ class EngramDataset(Dataset):
       masks.append(torch.full((k,), _GROUP_KEY_TO_ID[group]))
       inputs.append(generate_patterns(n_samples, k, p_active))
 
-    self.masks = torch.cat(masks, dim=0)
+    self.masks = torch.cat(masks, dim=0) # Told us about which index belong to which features like 0 1 2
     self.inputs = torch.cat(inputs, dim=1)
 
   def __len__(self):

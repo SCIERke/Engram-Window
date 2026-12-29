@@ -1,6 +1,4 @@
-def main():
-    print("Hello from engram-window!")
-
+from experiments.time_window.run import run
 
 if __name__ == "__main__":
-    main()
+  run()
